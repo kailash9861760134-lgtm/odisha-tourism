@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: odisha-tourism-backend
+    env: docker
+    plan: free
+    region: ohio
+    branch: main
+    repo: # TODO: Insert your GitHub repository URL here once you push this project to GitHub
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: 8080
